@@ -1,0 +1,1304 @@
+{
+ "titre": "Lis ton vêtement",
+ "chapo": "Retourne-le. Surjet, point d'arrêt, YKK, discharge : les mots pour briefer une usine et reconnaître un vêtement bien fait.",
+ "meta": "Cours · Matières et fabrication · 45 min",
+ "hook": "Un vêtement ment à l'endroit. Il avoue à l'envers.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "Un jean brut de près : rivets, passants, surpiqûres contrastées. Chaque détail est une décision de confection. Photo : Coldwrld, CC BY-SA 4.0"
+ },
+ "chapitres": [
+  {
+   "titre": "Coutures",
+   "accroche": "Retourne un vêtement : ses coutures disent comment il a été fabriqué, et combien de temps il a coûté.",
+   "photo": {
+    "src": "machine-overlock.jpg",
+    "cap": "Une surjeteuse industrielle Brother : elle coupe le bord du tissu et l'entoure de fils en un seul passage. Photo : Prefine, CC BY-SA 4.0"
+   },
+   "versus": [
+    {
+     "src": "rabattue.jpg",
+     "cap": "Une couture rabattue sur un tissu rouge : deux lignes de piqûre parallèles, aucun bord brut. Photo : Kelly Hogaboom, CC BY-SA 2.0"
+    },
+    {
+     "src": "anglaise.jpg",
+     "cap": "Une couture anglaise sur un coton à fleurs : le bord brut est enfermé dans un petit pli piqué. Photo : Kelly Hogaboom, CC BY-SA 2.0"
+    }
+   ],
+   "chiffre": {
+    "v": "45 m",
+    "t": "de fil : la consommation approximative d'un t-shirt, d'après le fabricant de fil Coats."
+   },
+   "paras": [
+    "Prends un t-shirt et retourne-le. Sur le côté, le bord du tissu est enfermé dans des fils qui bouclent : c'est un surjet. La surjeteuse (overlock en anglais) coupe le bord et l'entoure de fils en un seul passage, avec deux à cinq fils selon la solidité voulue : quatre pour les coutures qui tirent, cinq pour la couture de sécurité. C'est rapide et ça s'étire, d'où sa place sur presque toutes les mailles.",
+    "Retourne maintenant un jean : à l'entrejambe, tu vois deux lignes parallèles et aucun bord brut. C'est une couture rabattue (flat-felled seam), la plus solide parce que chaque bord est replié dans l'autre et piqué deux fois. On la trouve surtout aux entrejambes, aux empiècements du dos et aux fourches de jeans, des zones qui travaillent beaucoup. Elle se fait sur une machine à double aiguille dédiée, donc elle prend plus de temps, et ce temps se paie.",
+    "La couture anglaise (French seam) cache le bord brut d'une autre façon. Tu couds une première fois envers contre envers, tu recoupes l'excédent, puis tu retournes et tu enfermes le tout dans une seconde couture. L'intérieur est propre, sans fil bouclé, et la couture se voit à peine de l'extérieur. Le prix à payer : elle ne convient qu'aux tissus fins, c'est pourquoi tu la vois sur une chemise légère et pas sur un hoodie.",
+    "Le flatlock pose les deux bords bout à bout, sans recouvrement. La couture reste plate, plus mince qu'un surjet, et c'est pour ça qu'on la trouve sur le sportswear : moins de tissu qui frotte. Attention, « zéro irritation » est aussi un argument de vente : un testeur indépendant n'a vu aucune différence sur ses randonnées. Et le « mock flatlock » des machines domestiques n'a que 3 fils contre 6 pour le vrai : il est plus faible.",
+    "Reste le recouvrement (coverstitch), l'ourlet extensible du t-shirt : deux ou trois lignes dessus, des boucles dessous. Coats le recommande pour poser un biais à l'encolure, avec un fil fin. Pour la densité, il donne 14 à 18 points par 3 cm sur du recouvrement, contre 12 à 14 sur une piqûre de maille. Dans un tech pack, nomme toujours la couture et son endroit : « flat-felled seams at inseam and back yoke » est lisible par une usine, « bien solide » ne l'est pas."
+   ],
+   "tableau": {
+    "cols": [
+     "Couture",
+     "Comment la reconnaître"
+    ],
+    "rows": [
+     [
+      "Surjet (504)",
+      "fils bouclés qui enferment le bord"
+     ],
+     [
+      "Piqûre (301)",
+      "une ligne droite, deux fils"
+     ],
+     [
+      "Rabattue",
+      "deux lignes, aucun bord brut"
+     ],
+     [
+      "Anglaise",
+      "un petit pli propre, pas de boucles"
+     ],
+     [
+      "Flatlock",
+      "plate, bords bout à bout"
+     ],
+     [
+      "Recouvrement (406)",
+      "lignes dessus, boucles dessous"
+     ]
+    ]
+   },
+   "note": "Les numéros entre parenthèses sont ceux de la norme ISO 4915, utilisés par Coats ; les guides ne décrivent pas tous le 406 de la même façon, vérifie avec ton usine. Un pouce vaut 2,54 cm : 12 à 14 points par 3 cm, la valeur de Coats pour une piqûre de t-shirt en maille, font environ 10 à 12 points par pouce (SPI). Sur la surpiqûre d'un jean, les guides divergent (7 à 8 SPI, ou 10 à 11) : écris la valeur voulue et fais-la valider sur échantillon.",
+   "citation": "Nomme la couture et son endroit : une usine ne devine pas.",
+   "quiz": [
+    {
+     "q": "Tu retournes un jean : deux lignes de piqûre parallèles, aucun bord brut. Quelle couture ?",
+     "options": [
+      "Un surjet",
+      "Une couture rabattue",
+      "Un flatlock"
+     ],
+     "bonne": 1,
+     "ok": "C'est la couture rabattue (flat-felled seam) : les bords sont repliés l'un dans l'autre et piqués deux fois, d'où l'absence de bord brut.",
+     "ko": "Non : un surjet laisse des fils bouclés visibles et un flatlock est une couture plate à bords bout à bout. Deux lignes parallèles sans bord brut, c'est la rabattue."
+    },
+    {
+     "q": "Un surjet visible à l'intérieur d'un t-shirt est un défaut de fabrication.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le surjet est la couture standard des mailles : il coupe le bord et l'enferme en un seul passage. Ce n'est pas un défaut, c'est un choix de construction.",
+     "ko": "Non, c'est faux : le surjet est normal sur un t-shirt. Ce qui compte, c'est qu'il soit régulier, sans fil qui dépasse."
+    },
+    {
+     "q": "Quel est l'intrus ? Deux de ces coutures replient le bord brut, une seule l'entoure de fils.",
+     "options": [
+      "Rabattue",
+      "Anglaise",
+      "Surjet"
+     ],
+     "bonne": 2,
+     "ok": "Le surjet ne replie rien : il coupe le bord et l'entoure de fils bouclés. La rabattue et l'anglaise enferment le bord dans un pli.",
+     "ko": "Pas tout à fait : la rabattue et l'anglaise replient le bord brut dans la couture. Le surjet, lui, l'entoure de boucles de fil."
+    }
+   ]
+  },
+  {
+   "titre": "Renforts",
+   "accroche": "Un vêtement lâche toujours au même endroit : là où ça tire. Les renforts sont posés avant que ça casse.",
+   "versus": [
+    {
+     "src": "bartack.jpg",
+     "cap": "Un point d'arrêt (bartack) en fil bleu : une petite barre de points serrés qui bloque l'extrémité d'une couture. Photo : Kelly Hogaboom, CC BY-SA 2.0"
+    },
+    {
+     "src": "rivet.jpg",
+     "cap": "Un bouton riveté en laiton sur un jean, au milieu des surpiqûres : le métal tient là où le fil seul céderait. Photo : Marcos André, CC BY 2.0"
+    }
+   ],
+   "chiffre": {
+    "v": "3,2 mm",
+    "t": "la largeur maximale d'une barre de point d'arrêt (1,6 à 3,2 mm) : une toute petite barre qui évite qu'une poche se déchire."
+   },
+   "paras": [
+    "Les rivets d'un jean viennent d'une plainte. Un client de Jacob Davis déchirait sans cesse ses poches, alors Davis les a renforcées avec du cuivre, aux coins des poches et au bas de la braguette, les endroits qui tirent le plus. Il s'associe à Levi Strauss, et le brevet n° 139 121 est accordé le 20 mai 1873. Ce brevet ne revendique pas le rivet en général : Davis reconnaît lui-même que des rivets servaient déjà dans les chaussures.",
+    "Le point d'arrêt (bartack) fait le même travail avec du fil. C'est une petite barre de points très serrés, large de 1,6 à 3,2 mm et longue de 6,4 à 9,5 mm. Tu la trouves aux ouvertures de poches, aux passants de ceinture, au bas de la braguette et aux coins de col. Sur un jean, vérifie ces endroits ; sur les photos, à gauche la barre de fil, à droite le métal : deux solutions pour le même problème.",
+    "Dans un tech pack, le point d'arrêt est un détail qu'on précise, parce qu'une usine peut l'oublier ou le faire à sa façon quand rien n'est écrit. Coats le range sous le point 304, un point fait pour les endroits où la sécurité de la couture compte. Écris le type de point, la longueur en millimètres et l'endroit exact. Exemple : « bartacks at both ends of each pocket opening, matching thread ».",
+    "Une poche se lit de l'extérieur. La poche plaquée (patch pocket) est un morceau de tissu cousu sur le devant, la poche à passepoil (welt pocket) une fente bordée de tissu, comme au dos d'un chino, et la poche kangourou la grande poche plaquée d'un hoodie, qui s'étire et se déchire si elle est mal cousue. Derrière l'ouverture, la doublure de poche encaisse les clés et les mains. Nomme son tissu au lieu d'écrire « tissu de poche ».",
+    "Les coudières et les genouillères doublent le tissu là où il s'use, le gousset (une pièce en losange à l'entrejambe ou sous l'aisselle) donne de la liberté de mouvement, et les rubans de renfort (tape) tiennent les épaules et le col. Chaque renfort ajoute des pièces et des coutures, donc du coût, et la question n'est pas d'en mettre beaucoup mais de les mettre au bon endroit. Mon avis : c'est un vrai signe de qualité quand il est posé là où ça tire, du marketing quand il décore un endroit où rien ne tire."
+   ],
+   "tableau": {
+    "cols": [
+     "Renfort",
+     "Où le voir"
+    ],
+    "rows": [
+     [
+      "Point d'arrêt",
+      "poches, passants, braguette"
+     ],
+     [
+      "Rivet",
+      "coins de poches de jean"
+     ],
+     [
+      "Doublure de poche",
+      "derrière l'ouverture"
+     ],
+     [
+      "Coudières",
+      "coudes, genoux"
+     ],
+     [
+      "Gousset",
+      "entrejambe, aisselle"
+     ],
+     [
+      "Tape",
+      "col, épaules"
+     ]
+    ]
+   },
+   "note": "Levi Strauss & Co. présente le 20 mai 1873 comme l'anniversaire du jean, mais des pantalons de travail en denim existaient déjà : la nouveauté, c'était le rivet. C'est la version de la marque, à lire comme telle. Je n'ai trouvé aucune longueur ni aucun nombre de points standard pour un bartack : ils se fixent avec ton usine.",
+   "citation": "Un renfort se juge à l'endroit où il est posé, pas à son aspect.",
+   "quiz": [
+    {
+     "q": "À quoi sert un point d'arrêt ?",
+     "options": [
+      "Décorer une poche",
+      "Renforcer un endroit qui tire",
+      "Fermer l'ourlet"
+     ],
+     "bonne": 1,
+     "ok": "C'est une petite barre de points très serrés, posée aux coins de poches, aux passants et au bas de braguette, là où le tissu tire.",
+     "ko": "Non : un point d'arrêt ne décore pas et ne ferme pas l'ourlet. Il bloque un endroit qui tire, comme un coin de poche."
+    },
+    {
+     "q": "Jacob Davis a inventé le rivet en 1873.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le brevet couvre des pantalons à poches rivetées. Des rivets servaient déjà aux chaussures : Davis le dit lui-même dans le brevet.",
+     "ko": "Non : le rivet existait déjà. Ce que Davis et Levi Strauss ont breveté, c'est son usage sur les ouvertures de poches d'un pantalon."
+    },
+    {
+     "q": "Quel est l'intrus ? Deux de ces pièces renforcent un endroit qui tire, une seule n'y change rien.",
+     "options": [
+      "Point d'arrêt",
+      "Rivet",
+      "Étiquette de col"
+     ],
+     "bonne": 2,
+     "ok": "Une étiquette de col informe ou signe la marque : elle ne renforce rien. Le point d'arrêt et le rivet bloquent un endroit qui tire.",
+     "ko": "Non : le point d'arrêt et le rivet sont deux renforts. L'étiquette de col, elle, ne renforce rien."
+    }
+   ]
+  },
+  {
+   "titre": "Bords",
+   "accroche": "Un tissu coupé s'effiloche. Tout l'art du bord, c'est de l'enfermer, ou de le fabriquer fermé.",
+   "versus": [
+    {
+     "src": "bord-franc.jpg",
+     "cap": "Le bord d'un coton juste coupé, avant surjet : les fils pendent et la frange s'allonge. Photo : Kelly Hogaboom, CC BY-SA 2.0"
+    },
+    {
+     "src": "lisiere.jpg",
+     "cap": "Le revers d'un jean brut laisse voir sa lisière : un bord tissé fermé, avec un liseré clair. Photo : Liface, CC BY-SA 3.0"
+    }
+   ],
+   "chiffre": {
+    "v": "×7",
+    "t": "la vitesse d'un métier à projectile par rapport à un métier à navette : plus de 1 000 coups de trame par minute contre environ 150."
+   },
+   "paras": [
+    "À gauche, le bord d'un coton juste coupé : les fils pendent et la frange s'allonge à chaque manipulation. Pour l'éviter, on enferme le bord. On le replie (ourlet), on le borde d'une bande (biais), on l'entoure de fils (surjet), ou on choisit un tissu dont le bord est déjà fermé : la lisière, à droite. Chaque solution a son look et son prix, et le tech pack doit dire laquelle tu veux.",
+    "La lisière (selvedge, de « self-edge ») est le bord que le tissu fabrique lui-même. Sur un vieux métier à navette, le fil de trame fait l'aller-retour sans être coupé, donc le bord se referme tout seul. Un métier à projectile lance des fils coupés à chaque passage : le bord frange et doit être surjeté. Le métier à navette tisse environ 150 coups de trame par minute, le projectile bien plus de 1 000.",
+    "Le liseré coloré, souvent rouge, est la signature d'un moulin, pas une règle : Nudie Jeans utilise de l'orange. La largeur du tissu à navette ne fait pas consensus : environ 80 cm contre 150 au projectile pour une source, 36 pouces contre 60 pour d'autres. Heddels résume prudemment que la lisière est « généralement, mais pas toujours » un signe de denim de meilleure qualité. Le reste dépend de la teinture, du coton, du grammage et de la vitesse de fabrication.",
+    "Le bord-côte est une maille à côtes élastique cousue aux poignets, au bas et au col des sweats. Un bon bord-côte s'étire et revient : quand il s'affaisse, même un beau marquage ne sauve pas l'allure d'un hoodie. Dans le tech pack, donne la hauteur, le type de côtes (1x1 ou 2x2) et l'élasthanne qui assure la reprise, car c'est lui qui fait revenir la maille. Exemple d'écriture : « 2x2 rib cuffs and hem, with spandex for recovery ».",
+    "Les ourlets se lisent aussi. Le recouvrement à deux aiguilles borde le t-shirt, un ourlet plié et piqué le pantalon, et l'ourlet brut (raw hem) est assumé sur certains jeans et t-shirts : il évolue au lavage, c'est le but. Le biais est une bande coupée à 45° du droit-fil : elle s'étire et épouse les courbes, d'où son usage aux cols et aux emmanchures. Coats recommande le point 406 pour le poser à l'encolure."
+   ],
+   "tableau": {
+    "cols": [
+     "Bord",
+     "Ce que tu vois"
+    ],
+    "rows": [
+     [
+      "Ourlet plié",
+      "deux lignes parallèles dessus"
+     ],
+     [
+      "Recouvrement",
+      "lignes dessus, boucles dessous"
+     ],
+     [
+      "Bord franc",
+      "bord coupé qui s'effiloche"
+     ],
+     [
+      "Lisière",
+      "liseré clair, bord tissé fermé"
+     ],
+     [
+      "Biais",
+      "bande fine sur col, emmanchure"
+     ],
+     [
+      "Bord-côte",
+      "maille à côtes, élastique"
+     ]
+    ]
+   },
+   "note": "Largeur d'un tissu à navette : environ 80 cm selon une source, 36 pouces (environ 91 cm) selon d'autres, et aucun chiffre chez Heddels. Je n'écris donc aucune largeur comme un fait.",
+   "citation": "Un bord ne s'effiloche pas quand quelqu'un a décidé de l'enfermer.",
+   "quiz": [
+    {
+     "q": "Pourquoi une lisière ne s'effiloche-t-elle pas ?",
+     "options": [
+      "Elle est surjetée à la main",
+      "Sur un métier à navette, le fil de trame n'est pas coupé au bord",
+      "Elle est enduite de colle"
+     ],
+     "bonne": 1,
+     "ok": "Sur un métier à navette, le fil de trame va et vient sans être coupé : le bord se referme tout seul. Le projectile, lui, coupe le fil et laisse une frange.",
+     "ko": "Non : ni la main ni la colle. Sur un métier à navette, le fil de trame fait l'aller-retour sans être coupé, donc le bord est fermé dès le tissage."
+    },
+    {
+     "q": "Un liseré rouge garantit un jean de qualité.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le liseré coloré est une signature de moulin, pas une règle : Nudie Jeans utilise de l'orange. Selon Heddels, la lisière est « généralement, mais pas toujours » un signe de qualité.",
+     "ko": "Non : un liseré dit d'où vient le tissu, pas que le jean est bon. Heddels parle de « généralement, mais pas toujours »."
+    },
+    {
+     "q": "Quel bord s'effiloche si personne ne s'en occupe ?",
+     "options": [
+      "Un ourlet plié et piqué",
+      "Un bord franc (raw edge)",
+      "Une lisière"
+     ],
+     "bonne": 1,
+     "ok": "Le bord franc est un bord simplement coupé : il s'effiloche ou roule. L'ourlet plié et la lisière sont déjà fermés.",
+     "ko": "Non : l'ourlet plié et la lisière sont fermés. Seul le bord franc, simplement coupé, s'effiloche."
+    }
+   ]
+  },
+  {
+   "titre": "Zips",
+   "accroche": "Un zip qui lâche rend toute la veste inutilisable. C'est la pièce qu'on teste le moins avant d'acheter.",
+   "photo": {
+    "src": "zips-trois.jpg",
+    "cap": "De haut en bas : un zip à dents métal, un zip à spirale (coil) corail, un zip à dents plastique moulées grises. Photo : Woodbine9, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "45 %",
+    "t": "de part de marché mondiale pour YKK dans les années 1980, selon un rapport Forbes de 2003 cité par Wikipédia."
+   },
+   "paras": [
+    "Il existe trois familles de dents. Le zip à spirale (coil) a des dents formées par un fil de polyester enroulé : c'est la majorité des ventes mondiales. Le zip à dents plastique moulées, que YKK appelle Vislon, a des dents plus visibles, injectées sur le ruban. Le zip métal, en laiton, aluminium ou nickel, reste le classique du jean, et il existe aussi des zips invisibles, dont les dents se cachent derrière le ruban.",
+    "Le chiffre précédé d'un dièse donne la taille de la chaîne : #3, #5, #7, #8 ou #10. Plus il est grand, plus les dents sont larges, ce qui change l'allure autant que la résistance. Pour un hoodie zippé ou une veste, tu écris la taille, la matière des dents, la longueur et le type : séparable (open-end) ou fermé en bas. Exemple : « YKK Vislon #5, open-end, black teeth, metal pull ».",
+    "YKK, c'est le nom que tu lis sur la tirette. Tadao Yoshida fonde l'entreprise en janvier 1934 à Tokyo, sous le nom de San-es Shokai, et le sigle YKK devient une marque en 1946. L'entreprise fabrique tout en interne, de la fonte du laiton à la teinture du ruban. Elle n'a pas inventé le zip : Whitcomb Judson dépose ses brevets en 1893, et Gideon Sundbäck met au point la version mise en vente en 1913.",
+    "Mon avis : un zip YKK n'est pas une garantie en soi, c'est une marque de fabricant avec plusieurs gammes, du zip léger au zip métal extra-résistant pour jean. La différence se joue donc sur la gamme et la taille, pas sur le logo. Dans les années 1980, Optilon pesait 8 % du marché et Talon 7 %, ce qui montre que YKK n'a jamais été seul. Dans ton brief, écris la référence exacte plutôt que « zip YKK ».",
+    "Boutons et pressions complètent la fermeture. Le bouton à tige (shank button) se cloue sur le tissu ; la pression (snap) se rive en deux parties qui s'emboîtent. Précise la matière, le diamètre, la finition (par exemple antique brass) et si le logo est gravé. Les pannes viennent souvent d'un curseur usé, qui n'appuie plus les dents l'une contre l'autre, ou d'une goupille de zip séparable arrachée du ruban."
+   ],
+   "tableau": {
+    "cols": [
+     "Famille",
+     "Dents"
+    ],
+    "rows": [
+     [
+      "Coil (spirale)",
+      "fil de polyester enroulé"
+     ],
+     [
+      "Plastique moulé",
+      "dents injectées (Vislon chez YKK)"
+     ],
+     [
+      "Métal",
+      "laiton, aluminium, nickel"
+     ],
+     [
+      "Invisible",
+      "dents cachées derrière le ruban"
+     ],
+     [
+      "Tailles",
+      "#3, #5, #7, #8, #10"
+     ]
+    ]
+   },
+   "note": "Les 45 % de YKK sont donnés sans année par la page Wikipédia de YKK et pour les années 1980 par un rapport Forbes de 2003 (page Zipper). Aucun chiffre récent n'est confirmé. Je n'ai trouvé aucun prix de zip fiable en euros : demande-le à ton usine.",
+   "citation": "Ce n'est pas le logo sur la tirette qui compte, c'est la gamme et la taille.",
+   "liste": [
+    {
+     "titre": "Signe de qualité",
+     "texte": "une taille de chaîne adaptée au vêtement, un curseur qui reste en place, un ruban souple, des dents régulières."
+    },
+    {
+     "titre": "Plutôt marketing",
+     "texte": "un logo mis en avant sur une gamme basique, ou une tirette gravée sur un zip qui n'est pas celui demandé dans le brief."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que veut dire « #5 » sur un zip ?",
+     "options": [
+      "Sa longueur en centimètres",
+      "La largeur de ses dents (la taille de la chaîne)",
+      "Le nombre de dents au pouce"
+     ],
+     "bonne": 1,
+     "ok": "Le dièse donne la taille de la chaîne : #3, #5, #7, #8, #10. Plus le chiffre est grand, plus les dents sont larges.",
+     "ko": "Non : ce n'est ni une longueur ni un nombre de dents. Le chiffre derrière le dièse donne la largeur des dents."
+    },
+    {
+     "q": "YKK a inventé la fermeture éclair.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Whitcomb Judson dépose ses brevets en 1893, Gideon Sundbäck met au point la version vendue en 1913. YKK naît en 1934.",
+     "ko": "Non : YKK est fondée en 1934. Judson (1893) et Sundbäck (1913) ont posé les bases du zip."
+    },
+    {
+     "q": "Sur la photo, le zip du milieu, corail, est…",
+     "options": [
+      "Un zip métal",
+      "Un zip à spirale (coil)",
+      "Un zip plastique moulé"
+     ],
+     "bonne": 1,
+     "ok": "Ses dents sont formées d'un fil enroulé : c'est un zip à spirale. Le métal est en haut, le plastique moulé en bas.",
+     "ko": "Non : le zip du milieu a des dents formées d'un fil enroulé, c'est un coil. Le métal est en haut, le plastique moulé en bas."
+    }
+   ]
+  },
+  {
+   "titre": "Dedans",
+   "accroche": "L'intérieur d'un vêtement n'est pas fait pour être vu, et c'est pour ça qu'on y lit la vérité.",
+   "versus": [
+    {
+     "src": "etiquette.jpg",
+     "cap": "Une étiquette de marque cousue : le logo est dans la trame, le bord est piqué sur le tour. Photo : Basile Morin, domaine public"
+    },
+    {
+     "src": "patch-levis.jpg",
+     "cap": "Le patch de ceinture d'un Levi's 501, avec la date du brevet des rivets, 20 mai 1873. Photo : Olgierd Rudak, CC0"
+    }
+   ],
+   "chiffre": {
+    "v": "> 2 %",
+    "t": "d'écart de rétrécissement entre le tissu et l'entoilage : assez pour décoller le collage."
+   },
+   "paras": [
+    "Retourne un vêtement : trois choses se lisent. Un ruban de propreté (neck tape), cousu sur la couture du col, la cache et la renforce, et il peut porter un logo. Un entoilage raidit les endroits qui doivent tenir : cols, poignets, boutonnières. Des étiquettes disent ce que la loi et la marque veulent que tu saches, et c'est souvent là que se joue l'effet vraie marque, avant même que tu aies lu le prix.",
+    "Côté marque, quatre familles. L'étiquette tissée (damassée) a son logo tissé dans un ruban en fils fins et serrés : elle donne tout de suite un air de vraie marque, et se commande tôt. L'étiquette imprimée (tagless) ne gratte pas mais peut s'effacer, et l'étiquette drapeau (flag label) dépasse d'une couture, comme le Red Tab de Levi's. Le patch en cuir ou en jacron, un carton qui imite le cuir, se coud à la ceinture du jean, et le jacron se dégrade au lavage.",
+    "L'entoilage (interfacing) est un textile placé côté envers pour raidir une partie, renforcer une boutonnière ou empêcher une maille de se détendre. Il existe en tissé, en non-tissé et en maille, et la plupart des modèles modernes sont collés à chaud avec une pression modérée. Un entoilage collé peut se décoller et former des bulles après lavage : trop ou pas assez de chaleur, colle incompatible, ou rétrécissement différent, car plus de 2 % d'écart peut cisailler le collage. Dans le tech pack, nomme l'entoilage et sa matière, et demande un test de lavage sur échantillon.",
+    "La doublure cache l'envers des coutures et fait glisser une veste sur un pull. Elle ajoute un tissu, des pièces et des coutures : donc du coût, que tu retrouves dans le prix. Elle se nomme dans la nomenclature (BOM) avec sa composition, comme le fil, les étiquettes et le cordon. Une doublure oubliée dans la BOM est une doublure que l'usine choisira à ta place.",
+    "En France, l'étiquette de composition est obligatoire, en français, avec le pourcentage de chaque fibre ; la référence est le règlement européen 1007/2011. L'étiquette d'entretien est facultative mais fortement recommandée, parce qu'elle protège le vendeur en cas d'incident. L'indication du pays d'origine n'est pas obligatoire pour un vêtement, mais si tu l'écris, elle doit être exacte et pouvoir être justifiée. Un brief d'usine demande donc la composition en premier, puis l'entretien, et seulement ensuite l'étiquette de marque."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Rôle"
+    ],
+    "rows": [
+     [
+      "Entoilage",
+      "raidit col, poignets, boutonnières"
+     ],
+     [
+      "Doublure",
+      "cache l'envers de la veste"
+     ],
+     [
+      "Ruban de propreté",
+      "cache et renforce le col"
+     ],
+     [
+      "Étiquette de composition",
+      "obligatoire, en français"
+     ],
+     [
+      "Étiquette d'entretien",
+      "facultative, recommandée"
+     ],
+     [
+      "Étiquette de marque",
+      "tissée, imprimée ou patch"
+     ]
+    ]
+   },
+   "note": "Ce cours corrige l'ancien Lab, qui présentait l'entretien et le pays d'origine comme obligatoires en France : seule la composition l'est (source DGCCRF). Je n'écris aucun minimum de commande pour les étiquettes tissées : demande-le à l'usine.",
+   "citation": "L'intérieur d'un vêtement dit ce que l'extérieur ne dit pas.",
+   "quiz": [
+    {
+     "q": "Qu'est-ce qui est obligatoire sur l'étiquette d'un vêtement neuf vendu en France ?",
+     "options": [
+      "La composition en fibres, en français",
+      "Les symboles de lavage",
+      "Le pays de fabrication"
+     ],
+     "bonne": 0,
+     "ok": "Seule la composition est obligatoire. L'entretien est facultatif mais recommandé, et l'origine n'est pas obligatoire, mais doit être exacte si elle est écrite.",
+     "ko": "Non : l'entretien est facultatif et le pays d'origine n'est pas obligatoire. Seule la composition en fibres, en français, l'est."
+    },
+    {
+     "q": "Un col qui fait des bulles après quelques lavages : quel est le coupable le plus probable ?",
+     "options": [
+      "L'entoilage collé qui se décolle",
+      "Le surjet",
+      "Le ruban de propreté"
+     ],
+     "bonne": 0,
+     "ok": "Un entoilage mal collé ou qui ne rétrécit pas comme le tissu se décolle : des bulles apparaissent. Plus de 2 % d'écart de rétrécissement peut suffire.",
+     "ko": "Non : ni le surjet ni le ruban ne bullent. Ce sont les entoilages collés qui se décollent du tissu."
+    },
+    {
+     "q": "Une étiquette « Made in » est obligatoire sur un t-shirt vendu en France.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le pays d'origine n'est pas obligatoire pour un vêtement. S'il est indiqué, il doit pouvoir être justifié.",
+     "ko": "Non : seul le pays d'origine n'est pas obligatoire. Mais s'il est écrit, il doit être exact."
+    }
+   ]
+  },
+  {
+   "titre": "Imprimé",
+   "accroche": "Imprimer, c'est poser de la couleur sur le tissu. La vraie question : dessus, ou dans la fibre ?",
+   "photo": {
+    "src": "serigraphie.jpg",
+    "cap": "Une raclette pousse l'encre à travers l'écran : c'est le geste de base de la sérigraphie (ici dans un atelier d'art). Photo : North Tyneside Art Studio, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "149 à 166 °C",
+    "t": "la plage de cuisson citée pour un plastisol (300 à 330 °F). Les guides ne sont pas d'accord entre eux."
+   },
+   "paras": [
+    "La sérigraphie pousse l'encre à travers un écran, un cadre tendu de maille, avec une raclette. Il faut un écran par couleur. Le plastisol, une encre à base de PVC, reste posé sur le tissu et se fixe au four : un guide cite 149 à 166 °C, d'autres 320 °F ou 350 °F. Il convient au coton, au polyester et aux mélanges, mais plus l'encre est opaque, plus on la sent sous la main.",
+    "L'encre à l'eau fait l'inverse : elle s'enfonce dans la fibre, donc le tissu imprimé reste presque aussi souple que le reste. Elle brille surtout avec des encres foncées sur du coton 100 % clair. Le discharge est un cas à part : il décolore la teinture du coton déjà teint, puis dépose une couleur claire. Il ne marche vraiment que sur coton 100 %, et le blanc obtenu dépend de la teinture du tissu : il peut tirer sur le beige, d'où l'importance du BAT.",
+    "Le numérique n'a pas de minimum. Le DTG est une imprimante à jet d'encre qui travaille directement sur le vêtement. Le DTF imprime sur un film, qu'on poudre de colle puis qu'on presse sur le vêtement avant de retirer le film : l'encre repose sur le tissu, avec un toucher légèrement texturé. Les durées de vie annoncées (50 lavages pour le DTF, plus de 100 pour la sérigraphie) viennent d'un seul fournisseur, sans méthode de test.",
+    "Les effets se greffent sur ces bases. Le puff gonfle à la cuisson comme une mousse : formes simples seulement, et il se tasse un peu avec les lavages. Le haute densité (HD) donne un relief net aux bords droits. Le flock imite le velours, le foil la feuille métallique, le réfléchissant (type 3M) paraît gris le jour et blanc au flash, et la sublimation teint le polyester par la chaleur : la couleur est dans la fibre, mais seulement sur du polyester clair.",
+    "Pour ADV, la décision se prend sur trois questions : combien de pièces, combien de couleurs, quel tissu. Le numérique n'a pas de minimum, la sérigraphie devient rentable quand la série grandit : le chapitre Prix chiffre l'écart. Dis aussi ce que tu veux sentir : un toucher « soft hand » demande une encre plus fine ou un additif. Quelle que soit la technique, ton brief contient la technique, la couleur en Pantone, la taille, le placement et un fichier vectoriel."
+   ],
+   "tableau": {
+    "cols": [
+     "Technique",
+     "Sur ou dans le tissu"
+    ],
+    "rows": [
+     [
+      "Plastisol",
+      "dessus : couche souple"
+     ],
+     [
+      "À l'eau",
+      "dedans : toucher quasi nul"
+     ],
+     [
+      "Discharge",
+      "dedans : coton 100 % seulement"
+     ],
+     [
+      "DTG",
+      "jet d'encre direct, coton"
+     ],
+     [
+      "DTF",
+      "film collé sur le vêtement"
+     ],
+     [
+      "Flex",
+      "vinyle découpé, aplat"
+     ],
+     [
+      "Sublimation",
+      "dedans : polyester clair"
+     ]
+    ]
+   },
+   "note": "Températures de cuisson : 149 à 166 °C chez un guide, 320 °F chez d'autres, environ 350 °F chez un imprimeur en ligne. Demande à ton imprimeur la valeur de son encre et fais un test de lavage sur le BAT.",
+   "citation": "Dessus ou dedans : c'est la première question à poser à un imprimeur.",
+   "quiz": [
+    {
+     "q": "Un logo clair sur un hoodie noir en coton 100 %, sans aucune épaisseur au toucher. Quelle technique ?",
+     "options": [
+      "Plastisol",
+      "Discharge",
+      "Flex"
+     ],
+     "bonne": 1,
+     "ok": "Le discharge retire la teinture du coton là où on imprime et dépose une couleur claire : pas de couche, donc pas d'épaisseur. Le résultat dépend de la teinture, d'où le BAT.",
+     "ko": "Non : le plastisol et le flex laissent une couche sur le tissu. Le discharge, lui, décolore la fibre."
+    },
+    {
+     "q": "La sublimation marche sur un hoodie en coton noir.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "La sublimation teint le polyester par la chaleur, et seulement un tissu clair. Sur du coton noir, on choisit plutôt le discharge, le plastisol ou le DTF.",
+     "ko": "Non : la sublimation ne prend que sur du polyester clair. Sur du coton noir, elle ne marche pas."
+    },
+    {
+     "q": "Combien d'écrans faut-il pour un logo à trois couleurs en sérigraphie ?",
+     "options": [
+      "Un seul",
+      "Trois",
+      "Six"
+     ],
+     "bonne": 1,
+     "ok": "Un écran par couleur : c'est pourquoi le prix par pièce monte avec le nombre de couleurs.",
+     "ko": "Non : un écran par couleur, donc trois pour trois couleurs. D'où un prix qui monte avec les couleurs."
+    }
+   ]
+  },
+  {
+   "titre": "Broderie",
+   "accroche": "Broder, c'est dessiner avec du fil. Et la facture se compte en points, pas en couleurs.",
+   "photo": {
+    "src": "broderie-usine.jpg",
+    "cap": "Une rangée de brodeuses industrielles à plusieurs têtes : chaque tête brode un motif sur une pièce. Photo : USAID Pakistan, domaine public"
+   },
+   "versus": [
+    {
+     "src": "broderie-casquette.jpg",
+     "cap": "Lettres brodées en fil blanc sur une casquette marine, avec un petit drapeau sur le côté. Photo : Wiki.cullin, CC0"
+    },
+    {
+     "src": "ecusson.jpg",
+     "cap": "Un écusson brodé cousu sur une veste : le motif est brodé, le tour est bordé d'un bord roulé épais. Photo : Horemu, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "6,4 mm",
+    "t": "la hauteur minimale d'une lettre minuscule brodée selon Fourthwall (0,25 pouce). Une majuscule : 7,6 mm."
+   },
+   "paras": [
+    "La machine suit un fichier de points : c'est la digitalisation (digitizing), souvent un fichier .DST. Elle se paie une fois, puis le prix dépend surtout du nombre de points et pas du nombre de couleurs. Trois points de base : le satin pour les lettres et les contours, le remplissage (tatami) pour les grandes surfaces, le point droit pour les petits détails. Une zone brodée dense raidit le vêtement : plus il y a de points, plus c'est lourd, et plus c'est cher.",
+    "Il y a des limites physiques. Fourthwall demande 0,25 pouce (6,4 mm) pour une lettre minuscule, 0,3 pouce (7,6 mm) pour une majuscule et 1,3 mm pour le plus fin des détails. D'autres guides acceptent 5 mm en bas de casse et 3,8 mm en capitales, donc la limite dépend aussi de la police et du fil. En dessous, les points se bouchent : prends 5 mm comme un plancher, pas comme une cible.",
+    "Le tissu compte autant que le fichier. Les matières lourdes (t-shirts épais, hoodies, sweats) donnent les meilleurs résultats, les tissus légers tirent et fronçent. Le froncement (puckering) est ce tissu qui ondule autour du logo : on le corrige avec un stabilisateur plus rigide (heavier backing) ou un motif moins dense. Fourthwall plafonne à 15 000 points sur une zone de 4 x 4 pouces et à 6 couleurs de fil, ce qui donne une idée de ce qu'une petite série accepte.",
+    "Les effets sont des variantes. Le 3D puff glisse une mousse sous le fil : les traits doivent faire entre 0,2 et 0,5 pouce. La chenille fait des boucles épaisses de lettre de veste varsity, la chaînette trace des maillons façon chemise de bowling, et la bouclette imite l'éponge avec de petites boucles régulières. L'appliqué fixe un morceau de tissu découpé avec un contour satin ; en version bord brut, le tissu s'effiloche exprès.",
+    "L'écusson brodé est brodé à part sur un tissu de base, puis bordé d'un surjet épais : le bord merrow, du nom de la Merrow Machine Company. Cette société est créditée de l'invention du surjet en 1881, même si les dates divergent selon les sources. L'écusson tissé (jacquard) rend mieux les détails fins, le patch PVC se moule. Dans le brief, écris la technique, la largeur, le placement mesuré depuis le HPS, la référence de fil (Madeira ou Isacord) et le fichier."
+   ],
+   "tableau": {
+    "cols": [
+     "Broderie",
+     "Pour quoi faire"
+    ],
+    "rows": [
+     [
+      "Plate (satin)",
+      "lettres et contours fins"
+     ],
+     [
+      "Remplissage (tatami)",
+      "grandes surfaces"
+     ],
+     [
+      "3D puff",
+      "relief mousse, casquettes"
+     ],
+     [
+      "Chaînette",
+      "script vintage"
+     ],
+     [
+      "Chenille",
+      "lettres de veste varsity"
+     ],
+     [
+      "Appliqué",
+      "grand motif, tissu rapporté"
+     ],
+     [
+      "Ton sur ton",
+      "logo discret"
+     ]
+    ]
+   },
+   "note": "Plancher de lisibilité : 6,4 mm chez Fourthwall, 5 mm (bas de casse) et 3,8 mm (capitales) chez un autre guide ; l'ancien Lab disait environ 5 mm. Fais valider ta taille par l'usine sur un BAT. Les prix de broderie sont au chapitre Prix.",
+   "citation": "En broderie, c'est le nombre de points qui fait le prix.",
+   "quiz": [
+    {
+     "q": "Le prix d'une broderie dépend surtout…",
+     "options": [
+      "du nombre de couleurs de fil",
+      "du nombre de points",
+      "de la couleur du vêtement"
+     ],
+     "bonne": 1,
+     "ok": "La broderie se facture au nombre de points. Un petit logo coûte peu, un grand visuel dense beaucoup plus. C'est la sérigraphie qui se paie à la couleur.",
+     "ko": "Non : ce n'est pas la couleur. La broderie se facture au nombre de points, la sérigraphie à la couleur."
+    },
+    {
+     "q": "Un texte brodé de 3 mm de haut reste lisible.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Les guides demandent de 3,8 à 7,6 mm selon le type de lettre. À 3 mm, les points se bouchent : passe à l'impression ou au patch tissé.",
+     "ko": "Non : en dessous de 4 à 5 mm, les points se bouchent et le texte devient une bouillie."
+    },
+    {
+     "q": "Tu veux de grosses lettres moelleuses façon veste de college. Quelle broderie ?",
+     "options": [
+      "Chenille",
+      "Point satin",
+      "Ton sur ton"
+     ],
+     "bonne": 0,
+     "ok": "La chenille fait des boucles épaisses et duveteuses : c'est l'effet lettre de veste varsity.",
+     "ko": "Non : le satin est lisse et le ton sur ton discret. L'effet moelleux de veste de college, c'est la chenille."
+    }
+   ]
+  },
+  {
+   "titre": "Lavages",
+   "accroche": "Le look « déjà porté » s'achète neuf : on teint, on lave, on use ou on gratte le vêtement avant de te le vendre.",
+   "versus": [
+    {
+     "src": "acid.jpg",
+     "cap": "Un jean délavé à l'acide, mode des années 1980 : marbrures claires très contrastées. Photo : Abroe23, CC BY-SA 4.0"
+    },
+    {
+     "src": "tiedye.jpg",
+     "cap": "Un tie-dye en spirale : les zones pliées et serrées restent claires. Photo : Desmont4joy, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "TCX",
+    "t": "le nuancier textile (Textile Cotton eXtended) pour la couleur d'un tissu teint, à valider sur un lab dip."
+   },
+   "paras": [
+    "Un vêtement teint en pièce (garment dyed) est cousu d'abord, teint ensuite. La teinture atteint donc aussi les fils de couture, le toucher devient doux comme « déjà porté », et la couleur reste un peu nuageuse aux coutures et aux cols. Le revers : le vêtement rétrécit dans le bain, le patron doit compenser, et il faut mesurer après teinture et pas avant. Pour ADV, c'est le premier point à clarifier avec l'usine : teint-elle le vêtement fini ou le tissu ?",
+    "La teinture pigmentaire (pigment dye) est une autre chimie : le pigment reste surtout en surface de la fibre. Le look délavé s'accentue donc avec les lavages, et un vêtement pigmenté pâlit plus vite qu'un vêtement teint au colorant réactif. Une marque comme Comfort Colors utilise les deux procédés selon ses lignes, du pigment pour le look délavé et du réactif pour des couleurs vives et plus tenaces. Dans le brief, écris « pigment dyed, vintage wash » et accepte que deux pièces ne soient jamais identiques.",
+    "Pour les jeans, les traitements passent par l'usure fabriquée. Le stone wash fait tourner le jean avec des pierres ponces, et l'acid wash utilise des pierres imbibées de javel ou de permanganate qui marbrent le tissu, comme sur la photo de gauche. Le traitement enzymatique fait manger les petites fibres de surface : toucher doux, effet discret. Le tie-dye, à droite, fait l'inverse : on plie, on serre, on teint, et les zones serrées restent claires.",
+    "Un délavage se brief avec un échantillon physique, le wash standard : une photo change selon l'écran. Pour la couleur d'un tissu teint, la référence textile est le Pantone TCX (Textile Cotton eXtended), validée sur un lab dip, un petit carré teint. Mais pour une encre imprimée, certains imprimeurs demandent plutôt une référence C (coated), parce que le plastisol est brillant : demande-leur. Dans les deux cas, la référence ne remplace pas la validation : un Pantone reste un repère, et c'est le lab dip ou le BAT qui tranche.",
+    "Un dernier traitement se touche à l'intérieur. Le molleton gratté passe sous des rouleaux à pointes qui sortent les fibres : l'intérieur devient duveteux, plus chaud et plus épais. Le french terry garde de petites boucles : il est plus léger et plus respirant, et il convient aux saisons douces. Retourne un sweat avant de choisir ton mot dans le brief : « brushed back fleece » et « loopback french terry » ne désignent pas la même matière."
+   ],
+   "tableau": {
+    "cols": [
+     "Traitement",
+     "Effet"
+    ],
+    "rows": [
+     [
+      "Teint en pièce",
+      "couleur douce, varie aux coutures"
+     ],
+     [
+      "Pigment",
+      "en surface, pâlit vite, vintage"
+     ],
+     [
+      "Stone wash",
+      "pierres ponces, usure homogène"
+     ],
+     [
+      "Acid wash",
+      "marbrures blanches"
+     ],
+     [
+      "Enzyme",
+      "toucher doux, effet discret"
+     ],
+     [
+      "Délavé soleil",
+      "plus clair en haut, en dégradé"
+     ],
+     [
+      "Moustaches",
+      "traits clairs aux hanches"
+     ],
+     [
+      "Gratté (brushed)",
+      "intérieur duveteux et chaud"
+     ]
+    ]
+   },
+   "note": "Les sources sur le pigment et le garment dye parlent surtout de t-shirts américains de grande série (Comfort Colors) : les effets sur un molleton lourd se valident sur échantillon. L'ancien Lab disait que les fils de couture en polyester ne prennent pas la teinture ; les sources trouvées parlent seulement d'une variation aux coutures et ne confirment pas ce point.",
+   "citation": "Une photo ne suffit jamais : un délavage se valide sur une pièce que tu tiens.",
+   "quiz": [
+    {
+     "q": "Quelle référence donner pour la couleur d'un tissu teint ?",
+     "options": [
+      "Un Pantone TCX",
+      "Un Pantone C",
+      "Une photo"
+     ],
+     "bonne": 0,
+     "ok": "TCX est le nuancier textile (coton teint), validé avec un lab dip. Pour une encre imprimée, demande à ton imprimeur : certains préfèrent le C.",
+     "ko": "Non : le C vient du papier couché et une photo change selon l'écran. Pour un tissu teint, la référence est le Pantone TCX avec un lab dip."
+    },
+    {
+     "q": "Une bonne photo suffit pour que l'usine reproduise un délavage.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Un délavage se brief avec un échantillon physique de référence, le wash standard, validé sur une pièce de pré-production.",
+     "ko": "Non : une photo change selon l'écran et la lumière. L'usine a besoin d'une pièce physique de référence."
+    },
+    {
+     "q": "Le french terry, c'est un envers de sweat…",
+     "options": [
+      "gratté et duveteux",
+      "à petites boucles",
+      "tissé en sergé"
+     ],
+     "bonne": 1,
+     "ok": "Le french terry garde de petites boucles côté intérieur, plus léger et plus respirant. Le duveteux, c'est le molleton gratté.",
+     "ko": "Non : le gratté est duveteux, le sergé est un tissé. Le french terry, lui, a de petites boucles à l'intérieur."
+    }
+   ]
+  },
+  {
+   "titre": "Hoodie",
+   "accroche": "Un hoodie compte une douzaine de pièces. Chacune est un choix, et chacune se brief.",
+   "photo": {
+    "src": "hoodie.jpg",
+    "cap": "Un hoodie sur mannequin : capuche, grande poche kangourou, côtes au bas et aux poignets. Photo : Missvain, CC BY 4.0"
+   },
+   "chiffre": {
+    "v": "350+ g/m²",
+    "t": "le seuil « heavyweight » d'un hoodie selon un guide d'imprimeur. Léger : 200 à 280, moyen : 280 à 350."
+   },
+   "paras": [
+    "Un hoodie est un sweat avec une capuche et, en version pull, une grande poche kangourou sur le devant. La version zippée a plutôt deux poches, une de chaque côté du zip. Les deux versions ont en général un cordon pour régler la capuche, et c'est lui qui pose la plupart des questions de sécurité sur les modèles pour enfant. Pour le sens du tricotage et l'histoire de Champion, lis « Le hoodie à contre-fil » : ici, on démonte la pièce, une pièce après l'autre.",
+    "Le tissu se choisit sur trois choses : le grammage, l'envers et la composition. Un guide d'imprimeur donne léger 200 à 280 g/m², moyen 280 à 350, lourd 350 et plus. Le french terry (envers à boucles) est plus léger et respirant, le molleton gratté plus chaud et plus épais. Mais le grammage seul ne dit pas tout : un french terry serré à 350 g/m² peut paraître plus lourd qu'un molleton lâche de même grammage.",
+    "Les manches changent toute la silhouette. L'épaule tombante (drop shoulder) pose la couture sur le haut du bras : silhouette carrée, oversize, avec un corps plus large que les épaules. Le raglan a une couture en diagonale de l'aisselle au col, et la manche montée est ronde et tombe pile sur l'os de l'épaule. Des coutures de côté, plutôt qu'un tube de tissu, aident un hoodie à garder sa forme après les lavages.",
+    "Une capuche 3 panneaux ajoute une bande centrale du front à la nuque : elle est plus arrondie et tient mieux sa forme qu'une capuche 2 panneaux, à une seule couture au milieu, plus pointue. Les cordons passent par des œillets (eyelets ou grommets), et un petit morceau de twill derrière l'œillet l'empêche de s'arracher du molleton. Les guides citent la capuche multi-panneaux, le cordon solide et l'œillet renforcé comme les détails qui font la différence.",
+    "Selon un guide d'achat, le poids de la capuche tire sur la couture du col : un ruban de maille ou de twill cousu dessus la renforce. La poche kangourou doit être surpiquée proprement, sinon elle s'étire, surtout sur un hoodie lourd porté souvent. Les côtes aux poignets et au bas doivent revenir en place : un bord-côte qui s'affaisse vieillit le hoodie. Et si tu vises un modèle pour enfant, un cordon de capuche interdit est un défaut critique, tolérance zéro."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Ce que tu écris"
+    ],
+    "rows": [
+     [
+      "Tissu",
+      "french terry ou gratté, g/m², composition"
+     ],
+     [
+      "Manche",
+      "tombante, raglan ou montée"
+     ],
+     [
+      "Capuche",
+      "2 ou 3 panneaux, épaisseur"
+     ],
+     [
+      "Cordon",
+      "plat ou rond, œillets, embouts"
+     ],
+     [
+      "Poche",
+      "kangourou, largeur, position"
+     ],
+     [
+      "Bord-côte",
+      "hauteur, côtes, élasthanne"
+     ],
+     [
+      "Col",
+      "ruban de propreté"
+     ],
+     [
+      "Marquage",
+      "technique, taille, placement"
+     ]
+    ]
+   },
+   "note": "Les avantages de la capuche 3 panneaux et de la double épaisseur viennent de boutiques et de blogs, pas de tests. Un guide trouve la double épaisseur structurante, un autre la juge trop lourde pour un col zippé : valide sur ton échantillon. D'autres blogs donnent des grammages différents (280 à 400 pour un fleece, 220 à 320 pour un french terry).",
+   "citation": "Un hoodie se lit pièce par pièce : capuche, cordon, col, poche, côtes.",
+   "quiz": [
+    {
+     "q": "À partir de quel grammage un hoodie est-il « lourd » selon un guide d'imprimeur ?",
+     "options": [
+      "200 g/m²",
+      "280 g/m²",
+      "350 g/m²"
+     ],
+     "bonne": 2,
+     "ok": "Léger : 200 à 280. Moyen : 280 à 350. Lourd : 350 et plus. D'autres guides donnent d'autres bornes, donc écris le grammage voulu.",
+     "ko": "Non : 200 et 280 sont les bornes du léger et du moyen. Le lourd commence à 350 g/m² selon ce guide."
+    },
+    {
+     "q": "Le french terry est l'intérieur gratté et duveteux d'un sweat.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le french terry garde de petites boucles à l'intérieur. Le duveteux, c'est le molleton gratté.",
+     "ko": "Non : c'est le contraire. Le french terry a des boucles, le molleton gratté est duveteux."
+    },
+    {
+     "q": "Quel signe te dit qu'une capuche est en 3 panneaux ?",
+     "options": [
+      "Une bande au milieu, du front à la nuque",
+      "Une couture unique au centre",
+      "Un cordon plat"
+     ],
+     "bonne": 0,
+     "ok": "La bande centrale du front à la nuque est la pièce en plus. Une capuche 2 panneaux n'a qu'une couture au milieu.",
+     "ko": "Non : la couture unique au centre, c'est la capuche 2 panneaux. En 3 panneaux, une bande centrale va du front à la nuque."
+    }
+   ]
+  },
+  {
+   "titre": "Défauts",
+   "accroche": "Un défaut n'a pas toujours la même gravité : tout dépend de l'endroit, et de ce que tu as écrit.",
+   "chiffre": {
+    "v": "2,5",
+    "t": "l'AQL le plus courant pour les défauts majeurs des biens de consommation. 4,0 pour les mineurs, 0 pour les critiques."
+   },
+   "paras": [
+    "Un contrôle qualité classe les défauts en trois niveaux. Critique : zéro accepté (cordon interdit aux enfants, produit inflammable, substance toxique) ; majeur : un zip cassé, une couture ouverte, une mesure incorrecte, un défaut sévère du tissu ; mineur : un fil qui dépasse, une marque qui s'efface, une petite irrégularité de piqûre. Ces classements varient selon l'acheteur, la catégorie et la commande. La gravité dépend aussi de la zone du vêtement : un défaut bien visible pèse plus qu'un défaut caché.",
+    "L'AQL (acceptable quality level) fixe combien de pièces défectueuses sont tolérées dans un échantillon. Pour un lot de 4 000 pièces au niveau général II, la lettre code est L : on contrôle 200 pièces, le lot passe si 10 pièces ou moins sont défectueuses, et il est refusé à 11. Le niveau se négocie : 1,0 pour les catégories à risque. À écrire dans la commande, sinon tu n'as aucune base pour réclamer.",
+    "La tolérance est l'écart accepté sur une mesure. Proper Cloth, sur ses chemises, accepte plus ou moins 0,4 pouce (environ 1 cm) sur la largeur de poitrine, 0,5 pouce sur la longueur de manche et on double pour obtenir la circonférence. Sur un pantalon : plus ou moins 0,3 pouce à la taille et 0,5 à l'entrejambe. Sans point de mesure défini, à plat ou porté, une tolérance ne veut rien dire.",
+    "Les défauts de décor ont leurs causes. Un blanc grisâtre sur un hoodie noir : il manque la sous-couche blanche (underbase) ; des couleurs décalées : un défaut de repérage (out of registration) ; du tissu qui ondule autour d'une broderie : des fronces, souvent un stabilisateur trop léger ou trop de points. Une encre qui part au lavage vient d'une cuisson insuffisante, et un discharge qui sort beige est normal : c'est la teinture d'origine du coton, d'où le BAT.",
+    "Pour éviter de payer un défaut, valide le PP sample par écrit : c'est ta référence si la production dérape. Le TOP sample, pris dans la production, sert à vérifier qu'elle ressemble au PP. Quatre mots dans le brief évitent la plupart des ratés de décor : underbase, vector file, strike-off, Pantone TCX. Un défaut écrit dans la commande se réclame, un défaut deviné se discute."
+   ],
+   "tableau": {
+    "cols": [
+     "Défaut",
+     "Gravité courante"
+    ],
+    "rows": [
+     [
+      "Zip cassé",
+      "majeur"
+     ],
+     [
+      "Couture ouverte",
+      "majeur"
+     ],
+     [
+      "Mesure hors tolérance",
+      "majeur"
+     ],
+     [
+      "Fil qui dépasse",
+      "mineur"
+     ],
+     [
+      "Marque qui s'efface",
+      "mineur"
+     ],
+     [
+      "Petite irrégularité de piqûre",
+      "mineur"
+     ],
+     [
+      "Cordon interdit (enfant)",
+      "critique"
+     ]
+    ]
+   },
+   "note": "Les classements viennent d'un article de SPS Commerce et de listes d'acheteurs : ce sont des valeurs typiques, pas une norme. Fronces, ourlets irréguliers et impressions décalées ne sont pas classés dans les sources trouvées, d'où « gravité variable ». Les listes détaillées de Kohl's n'ont pas pu être ouvertes (accès bloqué).",
+   "citation": "Un défaut non défini dans la commande est un défaut que tu ne pourras pas réclamer.",
+   "liste": [
+    {
+     "titre": "1. Couture ouverte",
+     "texte": "deux pièces qui se séparent. Majeur."
+    },
+    {
+     "titre": "2. Point sauté",
+     "texte": "un trou dans la ligne de couture. Souvent majeur."
+    },
+    {
+     "titre": "3. Fil qui dépasse",
+     "texte": "un bout de fil non coupé. Mineur."
+    },
+    {
+     "titre": "4. Fronces",
+     "texte": "une couture ou une broderie qui ondule. Gravité variable."
+    },
+    {
+     "titre": "5. Ourlet irrégulier",
+     "texte": "une hauteur qui change le long du bord. Gravité variable."
+    },
+    {
+     "titre": "6. Variation de teinte",
+     "texte": "deux pièces ou deux zones de couleurs différentes (shading). Parfois majeur."
+    },
+    {
+     "titre": "7. Impression décalée",
+     "texte": "les couleurs ne tombent pas l'une sur l'autre. À régler au BAT."
+    },
+    {
+     "titre": "8. Mesure hors tolérance",
+     "texte": "une taille qui sort de la fourchette écrite. Majeur."
+    },
+    {
+     "titre": "9. Tache, trou, marque",
+     "texte": "une marque qui part est mineure, un trou ne l'est pas."
+    },
+    {
+     "titre": "10. Zip ou étiquette fautifs",
+     "texte": "un zip cassé est majeur, une étiquette fausse se vérifie au PP."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Dans un contrôle AQL, un zip cassé est classé…",
+     "options": [
+      "critique",
+      "majeur",
+      "mineur"
+     ],
+     "bonne": 1,
+     "ok": "Un zip cassé figure parmi les défauts majeurs (AQL 2,5 typique). Un fil qui dépasse est mineur, un cordon interdit à un enfant est critique.",
+     "ko": "Non : le critique, c'est le cordon interdit à un enfant, le mineur un fil qui dépasse. Un zip cassé est majeur."
+    },
+    {
+     "q": "Un fil qui dépasse d'une couture est un défaut majeur.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Un fil qui dépasse est classé mineur (AQL 4,0 typique). Les majeurs sont les zips cassés, les coutures ouvertes, les mesures hors tolérance.",
+     "ko": "Non : c'est un défaut mineur. Les défauts majeurs sont plutôt les coutures ouvertes ou les zips cassés."
+    },
+    {
+     "q": "Pour un lot de 4 000 pièces au niveau II, combien de pièces contrôle-t-on selon QIMA ?",
+     "options": [
+      "80",
+      "200",
+      "500"
+     ],
+     "bonne": 1,
+     "ok": "La lettre code est L : on contrôle 200 pièces. À AQL 2,5, le lot passe jusqu'à 10 pièces défectueuses et est refusé à 11.",
+     "ko": "Non : pour 4 000 pièces au niveau II, la lettre code est L, soit 200 pièces contrôlées."
+    }
+   ]
+  },
+  {
+   "titre": "Briefer",
+   "accroche": "L'usine ne lit pas dans tes pensées. Une ligne de tech pack est une phrase qui n'a qu'une seule interprétation.",
+   "photo": {
+    "src": "patron.jpg",
+    "cap": "Un patron tracé à la main sur du papier, avec ses repères : avant la première couture, il y a des lignes et des mesures. Photo : MissMessie, CC BY-SA 2.0"
+   },
+   "chiffre": {
+    "v": "6",
+    "t": "cases : technique, taille, placement, Pantone TCX, fichier vectoriel et BAT. Le brief d'un marquage tient en six cases."
+   },
+   "paras": [
+    "Un tech pack est le dossier de référence de ton produit. Il contient les dessins à plat (flat sketches, devant et dos), la nomenclature (BOM : tissus, fils, étiquettes), le tableau de mesures (POM) avec ses tolérances, les notes de construction (types de couture, surpiqûres, renforts), les coloris, les étiquettes et l'emballage, parfois un journal de révisions. Sur le dessin, une flèche avec une phrase s'appelle un callout.",
+    "Les échantillons arrivent dans un ordre. Le proto vérifie le style, le fit sample le tombé et les mesures, le size set les tailles après gradation, le PP sample est fait avec les tissus et finitions de production : la production ne démarre qu'après son approbation. Le TOP sample, pris dans la production, vérifie qu'elle ressemble au PP. Les noms et l'ordre varient selon les marques et les usines, mais valide toujours le PP par écrit.",
+    "Une bonne ligne tient en cinq temps : le nom de la technique, l'endroit, la mesure, la matière ou la couleur, le contrôle. « Flat-felled seams at inseam and back yoke », « bartacks at pocket corners and belt loops, matching thread », « twin-needle stitching on hems and armholes » : chaque phrase nomme une couture et un endroit. Ajoute les tolérances sinon tout passe, et dis si la mesure se prend à plat ou sur le corps.",
+    "La couleur d'un tissu s'écrit en Pantone TCX et se valide sur un lab dip, idéalement sous une lumière du jour standard (D65). Pour une encre, demande à ton imprimeur s'il veut du C. Un logo se donne en fichier vectoriel : Printful accepte l'EPS ou le PDF, et le PNG seulement à 300 PPP minimum. Un JPG de 300 pixels sera pixelisé à 25 cm de large.",
+    "Un placement se donne toujours avec trois infos : la zone (left chest, centre chest, back neck), la largeur et la distance depuis le HPS, le point haut de l'épaule où l'épaule rejoint le col. Sans point de départ, chaque taille donnera un résultat différent. On écrit aussi CF et CB, le milieu devant et le milieu dos, pour centrer le motif. Pour ADV, la même ligne se répète sur le hoodie, le pantalon et la veste : un modèle de brief suit."
+   ],
+   "tableau": {
+    "cols": [
+     "Mot",
+     "Ce que ça veut dire"
+    ],
+    "rows": [
+     [
+      "Tech pack",
+      "dossier technique complet"
+     ],
+     [
+      "Flat sketch",
+      "dessin à plat devant et dos"
+     ],
+     [
+      "BOM",
+      "nomenclature : tissus, fils, étiquettes"
+     ],
+     [
+      "POM",
+      "points de mesure, par taille"
+     ],
+     [
+      "Grading",
+      "passage d'une taille à l'autre"
+     ],
+     [
+      "Callout",
+      "flèche et texte sur le dessin"
+     ],
+     [
+      "MOQ",
+      "minimum de commande"
+     ],
+     [
+      "HPS",
+      "point haut de l'épaule"
+     ],
+     [
+      "Strike-off",
+      "essai sur le vrai tissu (BAT)"
+     ],
+     [
+      "PP sample",
+      "pièce de pré-production à valider"
+     ]
+    ]
+   },
+   "note": "Repères de placement de l'ancien Lab, non vérifiés par une source externe : left chest, 7 à 10 cm de large, environ 18 à 20 cm sous le HPS ; centre poitrine, 20 à 28 cm de large, haut à 8 à 10 cm sous le col ; nuque, 6 à 12 cm, environ 5 cm sous la couture du col. Prends-les comme point de départ avec Alexi et l'usine, pas comme une norme.",
+   "citation": "Technique, taille, placement, Pantone TCX, fichier vectoriel, BAT : six cases, zéro surprise.",
+   "liste": [
+    {
+     "titre": "FABRIC",
+     "texte": "Loopback french terry (or brushed back fleece), ___ gsm, ___ % cotton, pre-shrunk. Colour: Pantone ___ TCX, lab dip to approve."
+    },
+    {
+     "titre": "CONSTRUCTION",
+     "texte": "Drop shoulder, 3-panel hood, side seams, coverstitch hem, neck tape shoulder to shoulder, 2x2 rib cuffs and hem with spandex, kangaroo pocket with double-needle topstitch, bartacks at pocket corners."
+    },
+    {
+     "titre": "FRONT",
+     "texte": "Satin stitch embroidery, left chest, ___ cm wide, ___ cm below HPS, thread ___ (Madeira or Isacord reference), stitch file attached."
+    },
+    {
+     "titre": "TREATMENT",
+     "texte": "Garment dyed after construction, pre-shrunk. Physical wash standard will be sent."
+    },
+    {
+     "titre": "LABELS",
+     "texte": "Woven neck label ___ mm, end fold. Printed care label with fibre composition in French."
+    },
+    {
+     "titre": "SAMPLES",
+     "texte": "Strike-off for every print or embroidery before bulk. PP sample approved in writing. QC: AQL ___."
+    },
+    {
+     "titre": "PLEASE QUOTE",
+     "texte": "Price per piece at 50 / 100 / 300 pcs, MOQ, lead time."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce brief : « Plastisol print on black hoodie, logo 25 cm wide centre chest, vector file attached. » Qu'est-ce qui manque le plus ?",
+     "options": [
+      "La couleur en Pantone",
+      "La taille du logo",
+      "Le type d'encre"
+     ],
+     "bonne": 0,
+     "ok": "Il manque la couleur : sans référence Pantone, tu auras « un blanc ». Pense aussi à écrire underbase et strike-off.",
+     "ko": "Non : la taille et le type d'encre sont déjà écrits. Ce qui manque, c'est la couleur en Pantone."
+    },
+    {
+     "q": "À quoi sert le PP sample ?",
+     "options": [
+      "À valider par écrit la pièce de production avant de la lancer",
+      "À tester la couleur du tissu seule",
+      "À vendre en boutique"
+     ],
+     "bonne": 0,
+     "ok": "Le PP sample est fait avec les tissus et finitions de production : une fois approuvé, c'est ta référence pour toute la production.",
+     "ko": "Non : le lab dip teste la couleur seule, le salesman sample sert à la vente. Le PP valide la pièce de production."
+    },
+    {
+     "q": "Une tolérance, c'est la mesure de la taille de base.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Une tolérance est l'écart accepté sur une mesure, par exemple plus ou moins 1 cm. À écrire, sinon tout passe.",
+     "ko": "Non : la taille de base est la mesure cible. La tolérance est l'écart accepté autour d'elle."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes, trente secondes, en boutique, au Japon ou devant une annonce Vinted.",
+   "photo": {
+    "src": "jean-envers.jpg",
+    "cap": "Un jean retourné : poches, bandes de tissu et coutures de l'intérieur. Photo : 1Veertje, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "30 s",
+    "t": "trente secondes pour retourner, tirer, compter, regarder à contre-jour et tester les pièces mobiles."
+   },
+   "paras": [
+    "Tu n'as pas besoin d'outil. Retourne le vêtement avant de regarder son logo, parce que le logo est là pour séduire et l'intérieur pour tenir. Tout ce que le cours t'a montré se lit en quelques gestes : surjet régulier, couture rabattue sur un jean, ruban au col, étiquette de composition, zip. Garde une règle simple : un détail seul ne prouve rien, plusieurs détails qui vont dans le même sens, si.",
+    "Pour compter les points, repère trois centimètres de couture et compte les points. Coats donne 12 à 14 points par 3 cm pour une piqûre de t-shirt en maille, 14 à 16 pour un surjet et 14 à 18 pour un recouvrement, avec des aiguilles de 70 à 90 Nm. En dessous, la couture est lâche. Un jean ou un hoodie ont d'autres valeurs : prends ces chiffres comme repère pour un t-shirt, pas pour tout.",
+    "Au contre-jour, la trame doit être régulière. Un col ou des poignets qui bullent peuvent trahir un entoilage qui se décolle, et un tissu qui ondule autour d'un logo peut trahir des fronces de broderie. Aucun de ces signes n'est une preuve, mais chacun est une raison de regarder de plus près avant de payer.",
+    "Tu achètes au Japon, tu revends sur Vinted, tu prépares ADV : ces gestes servent dans les trois cas. Sur une annonce, tu n'as pas le vêtement en main, donc demande trois photos : l'intérieur du col avec l'étiquette de composition, une couture de côté, le zip ouvert et fermé. Sur tes propres annonces, ces trois photos rassurent l'acheteur, et elles te protègent si quelqu'un conteste l'état du vêtement.",
+    "Les gestes ont aussi leurs limites. Un vêtement d'occasion, chez un revendeur au Japon comme en friperie, a déjà vécu : un fil qui dépasse peut venir de l'usage et pas de la fabrication. Compare deux pièces de la même marque quand tu peux. Si l'une a l'intérieur propre et l'autre non, le défaut est dans cette pièce, pas dans la marque."
+   ],
+   "tableau": {
+    "cols": [
+     "Geste",
+     "Ce qu'il révèle"
+    ],
+    "rows": [
+     [
+      "Retourner",
+      "coutures, ruban de col"
+     ],
+     [
+      "Tirer la couture",
+      "elle baille ou tient"
+     ],
+     [
+      "Compter les points",
+      "densité par 3 cm"
+     ],
+     [
+      "Contre-jour",
+      "régularité, bulles, fronces"
+     ],
+     [
+      "Zip dix fois",
+      "curseur et dents"
+     ]
+    ]
+   },
+   "note": "Ces gestes repèrent des signaux, pas des garanties : une belle couture ne prouve pas un bon tissu, et un tissu épais ne prouve pas une belle couture. Les valeurs de points viennent de Coats pour un t-shirt en maille.",
+   "citation": "Retourne-le avant de juger.",
+   "quiz": [
+    {
+     "q": "Combien de points par 3 cm pour une piqûre de t-shirt en maille selon Coats ?",
+     "options": [
+      "4 à 6",
+      "12 à 14",
+      "30 à 40"
+     ],
+     "bonne": 1,
+     "ok": "Coats donne 12 à 14 points par 3 cm pour une piqûre 301 en maille, soit environ 10 à 12 points par pouce.",
+     "ko": "Non : 4 à 6 serait une couture très lâche et 30 à 40 beaucoup trop dense. Coats donne 12 à 14 points par 3 cm."
+    },
+    {
+     "q": "Sur une annonce Vinted, quelle photo demandes-tu en premier pour juger la fabrication ?",
+     "options": [
+      "Le vêtement porté",
+      "L'intérieur du col avec l'étiquette",
+      "L'emballage"
+     ],
+     "bonne": 1,
+     "ok": "L'intérieur du col montre le ruban, la couture et l'étiquette de composition, obligatoire en français pour un vêtement neuf.",
+     "ko": "Non : porté, le vêtement cache ses coutures. L'intérieur du col montre le ruban, la couture et l'étiquette."
+    },
+    {
+     "q": "Une couture qui baille quand tu tires dessus est un bon signe.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Une couture qui baille laisse voir son fil : le point est trop lâche ou la tension mauvaise.",
+     "ko": "Non : une couture solide reste fermée quand tu tires doucement dessus."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Chaque technique ajoute un coût, mais pas de la même façon : à la couleur, au point, à la pièce ou au moule.",
+   "photo": {
+    "src": "usine.jpg",
+    "cap": "Un grand atelier de couture ancien : chaque machine et chaque minute de travail entrent dans le prix. Photo : auteur inconnu, domaine public"
+   },
+   "chiffre": {
+    "v": "3,10 à 1,01 €",
+    "t": "une couleur en sérigraphie, de 50 à 1 000 pièces chez un imprimeur allemand (TTC)."
+   },
+   "paras": [
+    "Trois logiques de prix : à l'écran pour la sérigraphie (des frais fixes, puis un prix unitaire qui s'effondre quand la série grandit), au point pour la broderie, à la pièce pour le numérique. Chez l'imprimeur allemand Shirt-King (revendeur*, prix TTC avec 19 % de TVA, consultés le 30/11/2026), une couleur en sérigraphie coûte 3,10 € la pièce à 50 pièces, 2,00 € à 100, 1,42 € à 300 et 1,01 € à 1 000. À quatre couleurs et 50 pièces, elle atteint 8,43 €, presque le prix d'un DTG ou DTF de 26 à 99 pièces (8,92 €).",
+    "Le numérique (DTG ou DTF) coûte chez lui 14,59 € pour 1 à 10 pièces, 8,92 € pour 26 à 99, 6,20 € pour 100 à 199 et 4,72 € à partir de 200. Le flex monocouleur coûte 7,90 € jusqu'à 15 cm de haut. À 100 pièces, une couleur sérigraphiée (2,00 €) coûte donc environ le tiers d'un DTG ou d'un DTF (6,20 €). L'ancien Lab disait que le prix du numérique ne baisse pas avec la quantité : chez cet imprimeur, il baisse.",
+    "Pour la broderie, je n'ai pas trouvé de grille européenne publique fiable. Un guide américain donne 12 à 18 dollars par chemise pour un monogramme de 5 000 points, 15 à 50 dollars de frais de mise en place, et 5 à 15 dollars de plus pour un effet 3D ou un fil métallique. Un grand motif de plus de 30 000 points dépasse 50 dollars. Ce sont des prix de petites séries américaines, pas ceux d'une usine.",
+    "Pour les étiquettes, les zips et la confection, je n'ai trouvé aucune grille publique fiable : les annonces de places de marché n'indiquent ni les taxes ni les conditions. Le repère relatif de l'ancien Lab reste utile : étiquette tissée et rivet très bas, DTF, flex et sérigraphie ensuite, broderie plus haut, chenille encore plus, sequins, perles et broderie main tout en haut. Chaque pièce en plus dans un vêtement ajoute des coutures, donc du coût.",
+    "La bonne méthode n'est pas de deviner mais de demander. Pour chaque technique du brief, demande le prix à 50, 100 et 300 pièces, le minimum de commande (MOQ) et le délai. Demande aussi les frais fixes : écran, digitalisation, moule, et si le BAT est inclus. Compare les devis à quantité égale, et ne compare jamais une usine à un imprimeur de petites séries : leurs frais fixes ne sont pas les mêmes."
+   ],
+   "tableau": {
+    "cols": [
+     "Technique",
+     "Logique de prix"
+    ],
+    "rows": [
+     [
+      "Sérigraphie",
+      "par couleur, baisse vite avec la série"
+     ],
+     [
+      "Broderie",
+      "au nombre de points"
+     ],
+     [
+      "DTG ou DTF",
+      "à la pièce, baisse par paliers"
+     ],
+     [
+      "Flex",
+      "selon la taille du marquage"
+     ],
+     [
+      "Étiquette tissée",
+      "gros minimum, prix unitaire bas"
+     ],
+     [
+      "Teint en pièce",
+      "minimum par couleur"
+     ]
+    ]
+   },
+   "note": "Prix relevés le 30/11/2026 chez un revendeur (Shirt-King.de, TTC avec 19 % de TVA allemande, livraison en sus) : ils servent de repère de petites séries, pas de devis d'usine. Les prix de broderie sont en dollars et viennent d'un blog américain. Aucun prix de zip, d'étiquette tissée ou de confection n'est vérifié.",
+   "citation": "Ne devine pas un prix : demande-le à 50, 100 et 300 pièces.",
+   "quiz": [
+    {
+     "q": "Une couleur en sérigraphie à 300 pièces, chez un imprimeur allemand, TTC : à quel prix t'attendre ?",
+     "options": [
+      "0,40 €",
+      "1,42 €",
+      "5,00 €"
+     ],
+     "bonne": 1,
+     "ok": "1,42 € la pièce à partir de 300 pièces (3,10 € à 50, 1,01 € à 1 000) selon la grille de Shirt-King consultée le 30/11/2026.",
+     "ko": "Non : 1,42 € à 300 pièces. 0,40 € est trop bas et 5 € correspond à un petit nombre de couleurs ou de pièces."
+    },
+    {
+     "q": "Le DTG coûte le même prix à 1 pièce et à 200 pièces.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Chez cet imprimeur, il passe de 14,59 € (1 à 10 pièces) à 4,72 € (200 pièces et plus). Il baisse par paliers.",
+     "ko": "Non : sur la grille de Shirt-King, il passe de 14,59 € à 4,72 € entre 1 et 200 pièces."
+    },
+    {
+     "q": "Quelle technique se paie au nombre de points ?",
+     "options": [
+      "La sérigraphie",
+      "La broderie",
+      "Le flex"
+     ],
+     "bonne": 1,
+     "ok": "La broderie : un petit logo coûte peu, un grand visuel dense beaucoup plus. La sérigraphie se paie à la couleur.",
+     "ko": "Non : la sérigraphie se paie à la couleur et le flex à la taille. La broderie se paie au nombre de points."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Sources : Coats (points par 3 cm), Wikipédia (Seam, Overlock, Bar tack, Flatlock, Zipper, YKK, Interfacing, Hoodie), brevet US 139 121 (1873) et Levi Strauss & Co., Heddels (lisière), QIMA (AQL), SPS Commerce (défauts), Proper Cloth (tolérances), Techpacker (échantillons), Fourthwall et Printful (broderie), Shirt-King (prix du 30/11/2026), DGCCRF et règlement UE 1007/2011 (étiquetage), guides d'imprimeurs et de hoodies. Photos : Wikimedia Commons, auteur et licence en légende. Détail et URL de chaque source : recherche.md sur GitHub (https://github.com/damienrsl/cours-confection/blob/main/recherche.md). Hub : https://damienrsl.github.io/cours-vetement/",
+ "credits": []
+}
