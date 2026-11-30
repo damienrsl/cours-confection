@@ -75,11 +75,11 @@
     {
      "q": "Tu retournes un jean : deux lignes de piqûre parallèles, aucun bord brut. Quelle couture ?",
      "options": [
+      "Un flatlock",
       "Un surjet",
-      "Une couture rabattue",
-      "Un flatlock"
+      "Une couture rabattue"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "C'est la couture rabattue (flat-felled seam) : les bords sont repliés l'un dans l'autre et piqués deux fois, d'où l'absence de bord brut.",
      "ko": "Non : un surjet laisse des fils bouclés visibles et un flatlock est une couture plate à bords bout à bout. Deux lignes parallèles sans bord brut, c'est la rabattue."
     },
@@ -96,8 +96,8 @@
     {
      "q": "Quel est l'intrus ? Deux de ces coutures replient le bord brut, une seule l'entoure de fils.",
      "options": [
-      "Rabattue",
       "Anglaise",
+      "Rabattue",
       "Surjet"
      ],
      "bonne": 2,
@@ -168,11 +168,11 @@
     {
      "q": "À quoi sert un point d'arrêt ?",
      "options": [
+      "Fermer l'ourlet",
       "Décorer une poche",
-      "Renforcer un endroit qui tire",
-      "Fermer l'ourlet"
+      "Renforcer un endroit qui tire"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "C'est une petite barre de points très serrés, posée aux coins de poches, aux passants et au bas de braguette, là où le tissu tire.",
      "ko": "Non : un point d'arrêt ne décore pas et ne ferme pas l'ourlet. Il bloque un endroit qui tire, comme un coin de poche."
     },
@@ -189,11 +189,11 @@
     {
      "q": "Quel est l'intrus ? Deux de ces pièces renforcent un endroit qui tire, une seule n'y change rien.",
      "options": [
-      "Point d'arrêt",
+      "Étiquette de col",
       "Rivet",
-      "Étiquette de col"
+      "Point d'arrêt"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Une étiquette de col informe ou signe la marque : elle ne renforce rien. Le point d'arrêt et le rivet bloquent un endroit qui tire.",
      "ko": "Non : le point d'arrêt et le rivet sont deux renforts. L'étiquette de col, elle, ne renforce rien."
     }
@@ -261,11 +261,11 @@
     {
      "q": "Pourquoi une lisière ne s'effiloche-t-elle pas ?",
      "options": [
-      "Elle est surjetée à la main",
       "Sur un métier à navette, le fil de trame n'est pas coupé au bord",
-      "Elle est enduite de colle"
+      "Elle est enduite de colle",
+      "Elle est surjetée à la main"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Sur un métier à navette, le fil de trame va et vient sans être coupé : le bord se referme tout seul. Le projectile, lui, coupe le fil et laisse une frange.",
      "ko": "Non : ni la main ni la colle. Sur un métier à navette, le fil de trame fait l'aller-retour sans être coupé, donc le bord est fermé dès le tissage."
     },
@@ -283,10 +283,10 @@
      "q": "Quel bord s'effiloche si personne ne s'en occupe ?",
      "options": [
       "Un ourlet plié et piqué",
-      "Un bord franc (raw edge)",
-      "Une lisière"
+      "Une lisière",
+      "Un bord franc (raw edge)"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le bord franc est un bord simplement coupé : il s'effiloche ou roule. L'ourlet plié et la lisière sont déjà fermés.",
      "ko": "Non : l'ourlet plié et la lisière sont fermés. Seul le bord franc, simplement coupé, s'effiloche."
     }
@@ -354,11 +354,11 @@
     {
      "q": "Que veut dire « #5 » sur un zip ?",
      "options": [
+      "Le nombre de dents au pouce",
       "Sa longueur en centimètres",
-      "La largeur de ses dents (la taille de la chaîne)",
-      "Le nombre de dents au pouce"
+      "La largeur de ses dents (la taille de la chaîne)"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le dièse donne la taille de la chaîne : #3, #5, #7, #8, #10. Plus le chiffre est grand, plus les dents sont larges.",
      "ko": "Non : ce n'est ni une longueur ni un nombre de dents. Le chiffre derrière le dièse donne la largeur des dents."
     },
@@ -447,22 +447,22 @@
     {
      "q": "Qu'est-ce qui est obligatoire sur l'étiquette d'un vêtement neuf vendu en France ?",
      "options": [
-      "La composition en fibres, en français",
       "Les symboles de lavage",
+      "La composition en fibres, en français",
       "Le pays de fabrication"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Seule la composition est obligatoire. L'entretien est facultatif mais recommandé, et l'origine n'est pas obligatoire, mais doit être exacte si elle est écrite.",
      "ko": "Non : l'entretien est facultatif et le pays d'origine n'est pas obligatoire. Seule la composition en fibres, en français, l'est."
     },
     {
      "q": "Un col qui fait des bulles après quelques lavages : quel est le coupable le plus probable ?",
      "options": [
-      "L'entoilage collé qui se décolle",
+      "Le ruban de propreté",
       "Le surjet",
-      "Le ruban de propreté"
+      "L'entoilage collé qui se décolle"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Un entoilage mal collé ou qui ne rétrécit pas comme le tissu se décolle : des bulles apparaissent. Plus de 2 % d'écart de rétrécissement peut suffire.",
      "ko": "Non : ni le surjet ni le ruban ne bullent. Ce sont les entoilages collés qui se décollent du tissu."
     },
@@ -560,10 +560,10 @@
      "q": "Combien d'écrans faut-il pour un logo à trois couleurs en sérigraphie ?",
      "options": [
       "Un seul",
-      "Trois",
-      "Six"
+      "Six",
+      "Trois"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Un écran par couleur : c'est pourquoi le prix par pièce monte avec le nombre de couleurs.",
      "ko": "Non : un écran par couleur, donc trois pour trois couleurs. D'où un prix qui monte avec les couleurs."
     }
@@ -639,11 +639,11 @@
     {
      "q": "Le prix d'une broderie dépend surtout…",
      "options": [
+      "de la couleur du vêtement",
       "du nombre de couleurs de fil",
-      "du nombre de points",
-      "de la couleur du vêtement"
+      "du nombre de points"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "La broderie se facture au nombre de points. Un petit logo coûte peu, un grand visuel dense beaucoup plus. C'est la sérigraphie qui se paie à la couleur.",
      "ko": "Non : ce n'est pas la couleur. La broderie se facture au nombre de points, la sérigraphie à la couleur."
     },
@@ -660,11 +660,11 @@
     {
      "q": "Tu veux de grosses lettres moelleuses façon veste de college. Quelle broderie ?",
      "options": [
-      "Chenille",
       "Point satin",
+      "Chenille",
       "Ton sur ton"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "La chenille fait des boucles épaisses et duveteuses : c'est l'effet lettre de veste varsity.",
      "ko": "Non : le satin est lisse et le ton sur ton discret. L'effet moelleux de veste de college, c'est la chenille."
     }
@@ -740,11 +740,11 @@
     {
      "q": "Quelle référence donner pour la couleur d'un tissu teint ?",
      "options": [
+      "Une photo",
       "Un Pantone TCX",
-      "Un Pantone C",
-      "Une photo"
+      "Un Pantone C"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "TCX est le nuancier textile (coton teint), validé avec un lab dip. Pour une encre imprimée, demande à ton imprimeur : certains préfèrent le C.",
      "ko": "Non : le C vient du papier couché et une photo change selon l'écran. Pour un tissu teint, la référence est le Pantone TCX avec un lab dip."
     },
@@ -761,11 +761,11 @@
     {
      "q": "Le french terry, c'est un envers de sweat…",
      "options": [
+      "tissé en sergé",
       "gratté et duveteux",
-      "à petites boucles",
-      "tissé en sergé"
+      "à petites boucles"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le french terry garde de petites boucles côté intérieur, plus léger et plus respirant. Le duveteux, c'est le molleton gratté.",
      "ko": "Non : le gratté est duveteux, le sergé est un tissé. Le french terry, lui, a de petites boucles à l'intérieur."
     }
@@ -835,11 +835,11 @@
     {
      "q": "À partir de quel grammage un hoodie est-il « lourd » selon un guide d'imprimeur ?",
      "options": [
-      "200 g/m²",
+      "350 g/m²",
       "280 g/m²",
-      "350 g/m²"
+      "200 g/m²"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Léger : 200 à 280. Moyen : 280 à 350. Lourd : 350 et plus. D'autres guides donnent d'autres bornes, donc écris le grammage voulu.",
      "ko": "Non : 200 et 280 sont les bornes du léger et du moyen. Le lourd commence à 350 g/m² selon ce guide."
     },
@@ -856,11 +856,11 @@
     {
      "q": "Quel signe te dit qu'une capuche est en 3 panneaux ?",
      "options": [
-      "Une bande au milieu, du front à la nuque",
+      "Un cordon plat",
       "Une couture unique au centre",
-      "Un cordon plat"
+      "Une bande au milieu, du front à la nuque"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "La bande centrale du front à la nuque est la pièce en plus. Une capuche 2 panneaux n'a qu'une couture au milieu.",
      "ko": "Non : la couture unique au centre, c'est la capuche 2 panneaux. En 3 panneaux, une bande centrale va du front à la nuque."
     }
@@ -985,11 +985,11 @@
     {
      "q": "Pour un lot de 4 000 pièces au niveau II, combien de pièces contrôle-t-on selon QIMA ?",
      "options": [
-      "80",
       "200",
-      "500"
+      "500",
+      "80"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La lettre code est L : on contrôle 200 pièces. À AQL 2,5, le lot passe jusqu'à 10 pièces défectueuses et est refusé à 11.",
      "ko": "Non : pour 4 000 pièces au niveau II, la lettre code est L, soit 200 pièces contrôlées."
     }
@@ -1097,22 +1097,22 @@
     {
      "q": "Ce brief : « Plastisol print on black hoodie, logo 25 cm wide centre chest, vector file attached. » Qu'est-ce qui manque le plus ?",
      "options": [
-      "La couleur en Pantone",
+      "Le type d'encre",
       "La taille du logo",
-      "Le type d'encre"
+      "La couleur en Pantone"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Il manque la couleur : sans référence Pantone, tu auras « un blanc ». Pense aussi à écrire underbase et strike-off.",
      "ko": "Non : la taille et le type d'encre sont déjà écrits. Ce qui manque, c'est la couleur en Pantone."
     },
     {
      "q": "À quoi sert le PP sample ?",
      "options": [
-      "À valider par écrit la pièce de production avant de la lancer",
       "À tester la couleur du tissu seule",
+      "À valider par écrit la pièce de production avant de la lancer",
       "À vendre en boutique"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le PP sample est fait avec les tissus et finitions de production : une fois approuvé, c'est ta référence pour toute la production.",
      "ko": "Non : le lab dip teste la couleur seule, le salesman sample sert à la vente. Le PP valide la pièce de production."
     },
@@ -1180,20 +1180,20 @@
     {
      "q": "Combien de points par 3 cm pour une piqûre de t-shirt en maille selon Coats ?",
      "options": [
-      "4 à 6",
       "12 à 14",
+      "4 à 6",
       "30 à 40"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Coats donne 12 à 14 points par 3 cm pour une piqûre 301 en maille, soit environ 10 à 12 points par pouce.",
      "ko": "Non : 4 à 6 serait une couture très lâche et 30 à 40 beaucoup trop dense. Coats donne 12 à 14 points par 3 cm."
     },
     {
      "q": "Sur une annonce Vinted, quelle photo demandes-tu en premier pour juger la fabrication ?",
      "options": [
-      "Le vêtement porté",
+      "L'emballage",
       "L'intérieur du col avec l'étiquette",
-      "L'emballage"
+      "Le vêtement porté"
      ],
      "bonne": 1,
      "ok": "L'intérieur du col montre le ruban, la couture et l'étiquette de composition, obligatoire en français pour un vêtement neuf.",
@@ -1267,11 +1267,11 @@
     {
      "q": "Une couleur en sérigraphie à 300 pièces, chez un imprimeur allemand, TTC : à quel prix t'attendre ?",
      "options": [
-      "0,40 €",
       "1,42 €",
-      "5,00 €"
+      "5,00 €",
+      "0,40 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "1,42 € la pièce à partir de 300 pièces (3,10 € à 50, 1,01 € à 1 000) selon la grille de Shirt-King consultée le 30/11/2026.",
      "ko": "Non : 1,42 € à 300 pièces. 0,40 € est trop bas et 5 € correspond à un petit nombre de couleurs ou de pièces."
     },
@@ -1288,11 +1288,11 @@
     {
      "q": "Quelle technique se paie au nombre de points ?",
      "options": [
-      "La sérigraphie",
       "La broderie",
+      "La sérigraphie",
       "Le flex"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La broderie : un petit logo coûte peu, un grand visuel dense beaucoup plus. La sérigraphie se paie à la couleur.",
      "ko": "Non : la sérigraphie se paie à la couleur et le flex à la taille. La broderie se paie au nombre de points."
     }
@@ -1300,5 +1300,6 @@
   }
  ],
  "credits_titre": "Sources : Coats (points par 3 cm), Wikipédia (Seam, Overlock, Bar tack, Flatlock, Zipper, YKK, Interfacing, Hoodie), brevet US 139 121 (1873) et Levi Strauss & Co., Heddels (lisière), QIMA (AQL), SPS Commerce (défauts), Proper Cloth (tolérances), Techpacker (échantillons), Fourthwall et Printful (broderie), Shirt-King (prix du 30/11/2026), DGCCRF et règlement UE 1007/2011 (étiquetage), guides d'imprimeurs et de hoodies. Photos : Wikimedia Commons, auteur et licence en légende. Détail et URL de chaque source : recherche.md sur GitHub (https://github.com/damienrsl/cours-confection/blob/main/recherche.md). Hub : https://damienrsl.github.io/cours-vetement/",
- "credits": []
+ "credits": [],
+ "_melange": true
 }
